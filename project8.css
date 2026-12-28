@@ -1,0 +1,93 @@
+/* Robot arm project page. Shared layout comes from style.css and project7.css. */
+.arm-video {
+    max-width: 960px;
+    margin: 1.5rem auto 2rem;
+}
+
+.arm-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background-color: #000;
+}
+
+.arm-video figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    text-align: center;
+    opacity: 0.8;
+}
+
+.arm-table-wrap {
+    overflow-x: auto;
+    margin: 14px 0 22px;
+}
+
+.arm-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 16px;
+    color: #eee;
+}
+
+.arm-table th,
+.arm-table td {
+    padding: 10px 12px;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.arm-table thead th {
+    background: #222;
+    color: #fff;
+}
+
+.arm-table tbody th {
+    font-weight: 600;
+}
+
+.arm-docs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 14px 0 22px;
+}
+
+.arm-docs a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    border-radius: 6px;
+    background: #222;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: #fff;
+    font-size: 15px;
+    text-decoration: none;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.arm-docs a:hover,
+.arm-docs a:focus-visible {
+    background: #2f2f2f;
+    border-color: #4CAF50;
+}
+
+.project-section .arm-note {
+    font-size: 15px;
+    color: #bbb;
+}
+
+@media (max-width: 560px) {
+    .arm-table {
+        font-size: 14px;
+    }
+
+    .arm-table th,
+    .arm-table td {
+        padding: 8px;
+    }
+}

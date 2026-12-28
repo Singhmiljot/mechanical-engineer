@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A five-axis robot arm concept that moves a 1 kg part into an assembly fixture: joint torque sizing, 3D design, engineering drawings, stress analysis and a Blender animation.">
+    <meta name="author" content="Miljot Singh Gambhir">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Five-Axis Robot Arm for Pick-and-Place Assembly | Miljot Singh Gambhir">
+    <meta property="og:description" content="A five-axis robot arm concept that moves a 1 kg part into an assembly fixture: joint torque sizing, 3D design, engineering drawings, stress analysis and a Blender animation.">
+    <meta property="og:url" content="https://singhmiljot.github.io/mechanical-engineer/project8.html">
+    <meta property="og:image" content="https://singhmiljot.github.io/mechanical-engineer/images/og-preview.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+    <title>Five-Axis Robot Arm for Pick-and-Place Assembly | Miljot Singh Gambhir</title>
+    <link rel="stylesheet" href="style.css?v=10">
+    <link rel="stylesheet" href="project7.css?v=10">
+    <link rel="stylesheet" href="project8.css?v=10">
+    <link rel="stylesheet" href="lightbox.css?v=10">
+    <script src="lightbox.js?v=10" defer></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="top-nav" aria-label="Main navigation">
+            <div class="top-nav-content">
+                <div class="nav-left">
+                    <h1>
+                        Miljot Singh Gambhir
+                        <span class="title-designation">Mechanical Design Engineer</span>
+                    </h1>
+                </div>
+                <div class="nav-right">
+                    <ul class="nav-list" role="menubar">
+                        <li role="none">
+                            <a href="index.html#home" role="menuitem">Home</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#about" role="menuitem">About Me</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#skills" role="menuitem">Skills</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#education" role="menuitem">Education</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#experience" role="menuitem">Experience</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#projects" role="menuitem">Projects</a>
+                        </li>
+                        <li role="none">
+                            <a href="index.html#contact" role="menuitem">Contact</a>
+                        </li>
+                        <li class="resume-button-container" role="none">
+                            <button
+                                id="view-resume-btn"
+                                type="button"
+                                class="resume-btn"
+                                aria-label="View Resume">
+                                View Resume
+                            </button>
+                        </li>
+                    </ul>
+                    <!-- Add hamburger menu for mobile -->
+                    <button
+                        class="mobile-menu-toggle"
+                        aria-label="Toggle menu"
+                        aria-expanded="false"
+                        type="button">
+                        <span class="hamburger-icon"></span>
+                    </button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="project" class="project-section">
+                <div class="project-description">
+                    <h2>Five-Axis Robot Arm for Pick-and-Place Assembly</h2>
+                <div class="cs-stats">
+                    <div class="cs-stat"><span class="cs-value">5 axes</span><span class="cs-label">plus a two-finger gripper</span></div>
+                    <div class="cs-stat"><span class="cs-value">915 mm</span><span class="cs-label">reach with a 1 kg part</span></div>
+                    <div class="cs-stat"><span class="cs-value">5.5</span><span class="cs-label">lowest safety factor in the arm castings</span></div>
+                </div>
+                <div class="case-study">
+                    <div class="cs-item"><h4>Challenge</h4><p>Design an arm that picks a 1 kg part from a tray and places it in an assembly fixture 600 mm away. It has to be light, stiff and able to hold its position, with the motors and gearboxes inside the joints.</p></div>
+                    <div class="cs-item"><h4>Approach</h4><p>Set the requirements first, then worked out the torque at every joint and chose gearbox sizes. The hollow castings were shaped around those drives, checked for clearance and analysed for stress and bending.</p></div>
+                    <div class="cs-item"><h4>Outcome</h4><p>A complete 3D concept with a work cell, six engineering drawings, a strength report and an animated pick-and-place cycle, with a clear list of what is proven and what still needs work.</p></div>
+                </div>
+
+                <figure class="arm-video">
+                    <video controls muted playsinline preload="metadata" width="1920" height="1080" poster="images/project 8/video-poster.jpg" aria-label="36-second captioned animation: the robot arm picks a part from a tray, places it in a fixture, returns, and is then shown in an exploded view">
+                        <source src="images/project 8/robot-arm-animation.mp4" type="video/mp4">
+                    </video>
+                    <figcaption>One pick-and-place cycle, slowed down so each step is clear, followed by an exploded view of the motors, gearboxes and seals. Rendered in Blender.</figcaption>
+                </figure>
+
+                    <p>The idea builds on my time as a Robotic Assembly Design Engineer at Ather Energy, where I worked on robotic assembly systems, jigs and fixtures. This is a personal concept project: a small arm that loads steel parts into a fixture on a slotted work table.</p>
+                    <p>The shoulder turned out to be the critical joint. Weight near the gripper costs the most torque, so the arm sections are hollow castings with 3 to 3.2 mm walls, and the drives sit close to the joints they move. Making the drawings also exposed mistakes in the first 3D model, including missing bolt holes and a step in a cover face, which were then corrected.</p>
+
+                    <h3>Joint Torques:</h3>
+                    <p>Worst case: arm stretched out level with the part gripped, and every joint accelerating at once. The figures include a 1.5 design factor.</p>
+                    <div class="arm-table-wrap">
+                        <table class="arm-table">
+                            <thead><tr><th scope="col">Joint</th><th scope="col">Gearbox needs</th><th scope="col">Gearbox limit</th><th scope="col">Ratio</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Base turn</th><td>30.8 N·m</td><td>82 N·m</td><td>100:1</td></tr>
+                                <tr><th scope="row">Shoulder</th><td>131.6 N·m</td><td>157 N·m</td><td>100:1</td></tr>
+                                <tr><th scope="row">Elbow</th><td>57.6 N·m</td><td>82 N·m</td><td>100:1</td></tr>
+                                <tr><th scope="row">Wrist pitch</th><td>13.5 N·m</td><td>23 N·m</td><td>80:1</td></tr>
+                                <tr><th scope="row">Wrist roll</th><td>0.8 N·m</td><td>To confirm</td><td>30:1</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>Strength and Bending:</h3>
+                    <p>The lower arm and forearm were checked with finite element analysis. The method was within 3% of the textbook answer on a plain tube, and mid-arm stresses were within 10% of a separate beam calculation.</p>
+                    <div class="arm-table-wrap">
+                        <table class="arm-table">
+                            <thead><tr><th scope="col">Check</th><th scope="col">Lower arm</th><th scope="col">Forearm</th><th scope="col">Target</th></tr></thead>
+                            <tbody>
+                                <tr><th scope="row">Highest stress</th><td>13.9 MPa</td><td>8.5 MPa</td><td>Yields at 165 MPa</td></tr>
+                                <tr><th scope="row">Safety factor</th><td>5.5</td><td>11</td><td>2 or more</td></tr>
+                                <tr><th scope="row">Gripper drop from 1 kg</th><td>0.057 mm</td><td>0.025 mm</td><td>0.5 mm for the whole arm</td></tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <h3>What Is Proven and What Is Not:</h3>
+                    <div class="project-skills">
+                        <ul>
+                            <li>Met: 600 mm pick-to-place move, with no collisions in the pick, place and ready positions</li>
+                            <li>Met: strength of the lower arm and forearm</li>
+                            <li>Just missed: moving weight is 8.03 kg against a 7.9 kg target</li>
+                            <li>Still open: gearbox flexibility, ±0.2 mm repeatability, tolerances, cables and fatigue</li>
+                            <li>Still open: gearbox and motor sizes need confirming against current datasheets</li>
+                        </ul>
+                    </div>
+
+                    <h3>Engineering Drawings:</h3>
+                    <p>Preliminary A3 sheets in first-angle projection, with proposed materials. Select a picture to enlarge it, or open the PDF.</p>
+                    <div class="project-images">
+                        <img src="images/project 8/drawings/assembly.jpg" alt="Robot arm assembly drawing with side and front views, exploded view and a 28-item parts and materials list" loading="lazy">
+                        <img src="images/project 8/drawings/lower-arm.jpg" alt="Lower arm casting drawing with two views, two sections and bolt patterns" loading="lazy">
+                        <img src="images/project 8/drawings/forearm.jpg" alt="Forearm casting drawing with side view, two sections and 3D views" loading="lazy">
+                        <img src="images/project 8/drawings/shoulder-housing.jpg" alt="Shoulder housing casting drawing with section, motor end and base views" loading="lazy">
+                        <img src="images/project 8/drawings/base.jpg" alt="Base casting drawing with front, plan, rear and section views" loading="lazy">
+                        <img src="images/project 8/drawings/gripper-finger.jpg" alt="Gripper finger drawing at 2:1 scale" loading="lazy">
+                    </div>
+                    <div class="arm-docs">
+                        <a href="images/project 8/drawings/RA-00-001_assembly.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Assembly</a>
+                        <a href="images/project 8/drawings/RA-01-001_base.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Base</a>
+                        <a href="images/project 8/drawings/RA-02-001_shoulder-housing.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Shoulder housing</a>
+                        <a href="images/project 8/drawings/RA-03-001_lower-arm.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Lower arm</a>
+                        <a href="images/project 8/drawings/RA-04-001_forearm.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Forearm</a>
+                        <a href="images/project 8/drawings/RA-06-001_gripper-finger.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Gripper finger</a>
+                        <a href="images/project 8/strength-report.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-pdf" aria-hidden="true"></i> Strength report</a>
+                    </div>
+
+                    <h3>Software Used:</h3>
+                    <div class="project-software">
+                        <ul>
+                            <li>Blender (3D modelling, animation and rendering)</li>
+                            <li>Python (part geometry, drawings, torque and stress calculations)</li>
+                            <li>Microsoft Excel (joint torque calculator)</li>
+                            <li>Claude (AI assistant used for modelling, drawings and analysis)</li>
+                        </ul>
+                    </div>
+                    <h3>Keywords:</h3>
+                    <div class="project-tags">
+                        <ul>
+                            <li>Robotics</li>
+                            <li>Pick and Place</li>
+                            <li>Joint Torque Sizing</li>
+                            <li>Gearbox Selection</li>
+                            <li>Lightweight Castings</li>
+                            <li>Finite Element Analysis (FEA)</li>
+                            <li>Engineering Drawings</li>
+                            <li>Fixture Design</li>
+                            <li>Blender</li>
+                        </ul>
+                    </div>
+
+                    <h3>Project Images:</h3>
+                    <div class="project-images">
+                        <img src="images/project 8/robot-arm-hero.jpg" alt="Robot arm on a slotted work table with a tray of steel parts and an assembly fixture" loading="lazy">
+                        <img src="images/project 8/exploded-view.jpg" alt="Exploded view showing covers, motors, gearboxes, seals and gripper parts" loading="lazy">
+                        <img src="images/project 8/picking-part.jpg" alt="Robot arm reaching down to pick a steel part from the tray" loading="lazy">
+                        <img src="images/project 8/placing-part.jpg" alt="Gripper holding a 1 kg steel cube above the assembly fixture" loading="lazy">
+                        <img src="images/project 8/wrist-gripper.jpg" alt="Close-up of the wrist and two-finger gripper with ribbed rubber pads" loading="lazy">
+                        <img src="images/project 8/stress-maps.jpg" alt="Stress maps of the lower arm and forearm under the worst-case load, mostly below 5 MPa" loading="lazy">
+                    </div>
+                    <p class="arm-note">This is a concept design and is not ready for manufacture. It began with a review of a 2022 student robot arm drawing set; the layout, dimensions and parts shown here are new.</p>
+                </div>
+            <button class="back-to-projects" onclick="history.back()">Back</button>
+
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <strong>Miljot Singh Gambhir</strong>
+                <span>Mechanical Design Engineer · United Kingdom</span>
+            </div>
+            <nav class="footer-links" aria-label="Footer">
+                <a href="https://www.linkedin.com/in/miljotsinghgambhir/" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn</a>
+                <a href="mailto:miljotsinghgambhir@gmail.com"><i class="fa-solid fa-envelope" aria-hidden="true"></i> Email</a>
+                <a href="Miljot_Singh_Gambhir.pdf" target="_blank" rel="noopener"><i class="fa-solid fa-file-lines" aria-hidden="true"></i> CV</a>
+                <a href="index.html#contact"><i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Contact</a>
+            </nav>
+        </div>
+        <p class="footer-copy">&copy; 2026 Miljot Singh Gambhir. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" type="button">Back to Top</button>
+
+    <script src="script.js?v=10"></script>
+</body>
+</html>
