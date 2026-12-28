@@ -258,3 +258,25 @@ body {
         max-width: 100%;
     }
 }
+
+/* Product animation */
+.project1-video {
+    max-width: 960px;
+    margin: 1.5rem auto 2rem;
+}
+
+.project1-video video {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 8px;
+    background-color: #000;
+}
+
+.project1-video figcaption {
+    margin-top: 0.6rem;
+    font-size: 0.9rem;
+    text-align: center;
+    opacity: 0.8;
+}
